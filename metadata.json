@@ -1,0 +1,6 @@
+{
+  "name": "ผู้ช่วยตอบลูกค้า AI",
+  "description": "แอปช่วยพูดภาษาไทยแปลเป็นภาษาอังกฤษสำหรับตอบลูกค้า พร้อมคำแปลย้อนกลับเช็กความหมาย ช่วยวิเคราะห์แชทลูกค้า และจำข้อมูลร้านค้า",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
